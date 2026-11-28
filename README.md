@@ -1,2 +1,0 @@
-# Athlix
-Athlix sports stors
